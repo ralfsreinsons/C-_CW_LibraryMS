@@ -1,0 +1,21 @@
+[
+    {
+        "author": "JK",
+        "genre": "Fantasy",
+        "id": 1,
+        "isRead": true,
+        "rating": 5,
+        "title": "Harry Potter",
+        "year": 2000
+    },
+    {
+        "author": "idk",
+        "genre": "Comedy",
+        "id": 2,
+        "isRead": false,
+        "rating": 0,
+        "title": "Hobbit",
+        "year": 1900
+    }
+    
+]
